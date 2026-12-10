@@ -272,11 +272,6 @@ REPLACE:law_collectivized_agriculture = {
 		}
 	}
 
-	unlocking_laws = {
-		law_command_economy
-		law_cooperative_ownership
-	}
-
 	unlocking_technologies = { socialism }
 
 	ai_enact_weight_modifier = { #Petitions
